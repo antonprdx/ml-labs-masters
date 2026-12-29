@@ -1,0 +1,11 @@
+# lab3 — зависимости по фактическим импортам ноутбука
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# запуск ноутбука
+jupyterlab==4.7.0
+ipykernel==7.4.0
